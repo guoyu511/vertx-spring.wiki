@@ -1,3 +1,11 @@
+**在 spring 配置文件中添加 vertx:router 标签**
+
+```
+<vertx:router base-package="[your package name]"></vertx:router>
+```
+
+vertx:router 标签用于声明注解驱动的 `Router` 类。 base-package 属性定义了组件扫描的包。
+
 vertx-spring-web 的 Router 类实现方式与基于注解的 [Spring-MVC](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/mvc.html) 类似，每一个 Router 类可以实现多个 handler 方法。
 
 ```

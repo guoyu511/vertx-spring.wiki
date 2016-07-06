@@ -20,3 +20,17 @@ public class MyRouter {
 ```
 
 vertx-spring-web 会根据 xml 中配置的 base-package 在代码包中进行扫描，并解析所有包含 @VertxRouter 的类，并将其声明的 RouterHandler 方法注册到 `HttpServer` 的 Router 上。
+
+**注入 Vertx 实例**
+
+在所有基于 `@VertxRouter` 的实现类中，都可以直接注入当前 `Verticle` 实例所关联的 Vertx 实例：
+
+```
+@VertxRouter
+public class MyRouter {
+
+    @Autowired Vertx vertx;
+
+}
+
+```

@@ -23,7 +23,7 @@ vertx-spring-web 会根据 xml 中配置的 base-package 在代码包中进行�
 
 **注入 Vertx 实例**
 
-在所有基于 `@VertxRouter` 的实现类中，都可以直接注入当前 `Verticle` 实例所关联的 Vertx 实例：
+在所有基于 `@VertxRouter` 的实现类中，都可以直接注入当前 `ApplicationContext` 关联的 Vertx 实例
 
 ```
 @VertxRouter
